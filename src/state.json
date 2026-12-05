@@ -1,0 +1,14 @@
+{"v":1,"rev":0,"year":"2027","tagline":"Build, move, go.","example":true,"cards":[
+{"id":"s1","type":"photo","area":"travel","x":30,"y":44,"w":268,"r":-2,"z":1,"text":"Two weeks in Patagonia","scene":"ridge","ar":1.25,"img":null,"ex":true},
+{"id":"s2","type":"goal","area":"travel","x":330,"y":34,"w":272,"r":1.5,"z":2,"text":"Take one trip alone, somewhere I have never been","when":"Q3","done":false,"ex":true},
+{"id":"s3","type":"photo","area":"career","x":640,"y":54,"w":322,"r":1.2,"z":3,"text":"Work I would sign my name to","scene":"skyline","ar":0.68,"img":null,"ex":true},
+{"id":"s4","type":"word","area":"career","x":348,"y":268,"w":262,"r":-3,"z":4,"text":"Compound.","ex":true},
+{"id":"s5","type":"goal","area":"health","x":338,"y":372,"w":262,"r":-1.5,"z":5,"text":"Run a half marathon in under two hours","when":"Q2","done":false,"ex":true},
+{"id":"s6","type":"goal","area":"career","x":694,"y":350,"w":258,"r":-1.2,"z":6,"text":"Lead one project from first sketch to launch","when":"Q2","done":false,"ex":true},
+{"id":"s7","type":"photo","area":"health","x":44,"y":462,"w":276,"r":2,"z":7,"text":"Out the door by 6:30","scene":"road","ar":1,"img":null,"ex":true},
+{"id":"s8","type":"goal","area":"health","x":352,"y":596,"w":250,"r":1.8,"z":8,"text":"Lift three times a week, every week","when":"","done":false,"ex":true},
+{"id":"s9","type":"photo","area":"travel","x":660,"y":566,"w":236,"r":-1.6,"z":9,"text":"Northern lights from the water","scene":"sea","ar":1.3,"img":null,"ex":true},
+{"id":"s10","type":"goal","area":"career","x":56,"y":826,"w":270,"r":-1,"z":10,"text":"Save six months of living costs","when":"Q4","done":false,"ex":true},
+{"id":"s11","type":"word","area":"travel","x":362,"y":806,"w":270,"r":-2.5,"z":11,"text":"Go further.","ex":true},
+{"id":"s12","type":"note","area":"health","x":672,"y":936,"w":250,"r":2.2,"z":12,"text":"Small things, done daily, add up to a different year.","ex":true}
+]}

@@ -1,0 +1,12 @@
+const fs = require('fs'), path = require('path');
+const dir = __dirname, rd = f => fs.readFileSync(path.join(dir, f), 'utf8');
+const HEAD = '<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>2027 Vision Board</title>\n<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..800;1,6..96,400..800&family=Caveat:wght@500;600&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">\n';
+const css = rd('app.css');
+const js = rd('main.part.js') + '\n' + rd('claude.part.js') + '\n' + rd('scenes.part.js') + '\n' + rd('start.part.js');
+if (/<\/script|<!--/i.test(js)) throw new Error('unsafe sequence in js');
+if (/<\/style/i.test(css)) throw new Error('unsafe sequence in css');
+new Function(js);
+fs.writeFileSync(path.join(dir, 'app.js'), js);
+const html = '<!DOCTYPE html>\n<html lang="en">\n<head>\n' + HEAD + '<style id="app-css">' + css + '</style>\n</head>\n<body>\n<div id="app"></div>\n<script id="app-js">' + js + '</script>\n</body>\n</html>\n';
+fs.writeFileSync(path.join(dir, '..', 'claude-version.html'), html);
+console.log('built', html.length);
